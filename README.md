@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -435,4 +436,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
