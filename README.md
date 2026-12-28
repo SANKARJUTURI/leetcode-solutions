@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3903-smallest-stable-index-i](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Memoization
 |  |
 | ------- |
