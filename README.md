@@ -389,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -486,4 +487,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1175-prime-arrangements](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/1175-prime-arrangements) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SANKARJUTURI/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
